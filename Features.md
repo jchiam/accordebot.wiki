@@ -1,7 +1,15 @@
 AccordéBot supports a list of features elaborated below. Each section is maintained in a separate javascript file. Currently, the available scripts are:
 - [Sections `sections.js`](#sections)
+  - [full section list](#sections---full-section-list)
+  - [specific section list](#sections---specific-section-list)
 - [Guardian `guardian.js`](#guardian---keeper-of-the-key)
+  - [guardian](#guardian)
+  - [reset](#guardian---reset)
+  - [set](#guardian---set)
 - [Users `users.js`](#users)
+  - [who is](#users---who-is)
+  - [slack id](#users---slack-ids)
+  - [alias](#users---aliases)
 - [Roles `roles.js`](#roles)
 
 ***
@@ -60,19 +68,19 @@ hubot user(s) - full user list with slack IDs
 hubot alias(es) - returns a list of the aliases of all slack users
 ```
 
-## Who Is
+## Users - Who Is
 ```
 hubot who( )is <name> - returns relevant information and facebook picture of queries name
 ```
 Queries the member with either preferred name or recognised aliases of the member. This gives the current section(s) of the member and the Facebook profile photo using Facebook's API.
 
-## User Slack IDs
+## Users - Slack IDs
 ```
 hubot user(s) - full user list with slack IDs
 ```
 Returns the full slack team user list in the format `<slack name>:<slack id>` obtained from Slack's API.
 
-## User Aliases
+## Users - Aliases
 ```
 hubot alias(es) - returns a list of the aliases of all slack users
 ```
