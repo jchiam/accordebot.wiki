@@ -11,6 +11,7 @@ AccordéBot supports a list of features elaborated below. Each section is mainta
   - [slack id](#users---slack-ids)
   - [alias](#users---aliases)
 - [Roles `roles.js`](#roles)
+  - [roles](#roles)
 
 ***
 
